@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdpeek"
+version = "0.1.0"
+description = "A from-scratch Markdown to HTML converter with zero dependencies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Naim" }]
+keywords = ["markdown", "html", "converter", "parser", "cli", "zero-dependency"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Markup :: HTML",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
+
+[project.scripts]
+mdpeek = "mdpeek.cli:main"
+
+[tool.setuptools]
+packages = ["mdpeek"]
